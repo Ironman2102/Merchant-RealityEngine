@@ -206,7 +206,7 @@ media/           The stall film (MP4) and the looping banner
 
 ## Team
 
-Built by **Sriyanth**, **Dhruv Bhandari**, **Chinmay S**, **Chetana R** and **Devarshee Jitendra Mude**.
+Built by **Sriyanth**, **Dhruv Bhandari**, **Chinmay S** and **Devarshee Jitendra Mude**.
 
 <div align="center">
 <br>
